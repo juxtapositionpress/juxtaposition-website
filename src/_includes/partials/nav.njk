@@ -14,8 +14,10 @@
     {%- for item in navigation.items %}
     <li class="nav-item {% if item.children %}has-dropdown{% endif %}">
       {%- if item.children %}
+      {%- set childActive = false %}
+      {%- for child in item.children %}{% if page.url == child.url %}{% set childActive = true %}{% endif %}{% endfor %}
       <button
-        class="nav-link dropdown-toggle"
+        class="nav-link dropdown-toggle {% if childActive %}is-active{% endif %}"
         aria-expanded="false"
         aria-haspopup="true"
       >

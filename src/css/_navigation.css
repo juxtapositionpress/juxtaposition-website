@@ -145,7 +145,13 @@
   background: none;
   border: none;
   cursor: pointer;
-  font: inherit;
+  line-height: inherit;
+  /* a <button>, so match the a[href] link colours its sibling nav items get */
+  color: var(--text-color-link);
+}
+
+.dropdown-toggle:hover {
+  color: var(--text-color-link-active);
 }
 
 .dropdown-arrow {
@@ -256,7 +262,12 @@
     visibility: visible;
   }
 
+  .dropdown-item {
+    margin-bottom: 0;
+  }
+
   .dropdown-link {
+    white-space: nowrap;
     padding: var(--space-3) var(--space-4);
     padding-left: var(--space-4);
     border-bottom: none;
