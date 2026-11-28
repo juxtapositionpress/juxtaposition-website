@@ -2,6 +2,13 @@
   "items": [
     { "title": "About", "url": "/about/" },
     { "title": "Writing Circles", "url": "/writing-circles/" },
-    { "title": "Zine", "url": "/zine/" }
+    { "title": "Zine", "url": "/zine/" },
+    {
+      "title": "Conduct",
+      "children": [
+        { "title": "Code of Conduct", "url": "/code-of-conduct/" },
+        { "title": "Investigation Process", "url": "/investigation-process/" }
+      ]
+    }
   ]
 }
